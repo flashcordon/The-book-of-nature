@@ -11,8 +11,9 @@
 | Optique | 322 | 169 |
 | Physique quantique | 386 | 197 |
 | Physique des particules | 393 | 199 |
-| **Total** | **1 966** | **1 119** |
+| Formation et évolution des galaxies | 360 | 220 |
+| **Total** | **2 326** | **1 339** |
 
-**9 domaines de la physique recensés.**
+**10 domaines de la physique recensés.**
 
-Le décompte correspond aux blocs d'équations LaTeX, sans déduplication des équations communes à plusieurs disciplines. Chaque entrée explicative peut regrouper plusieurs équations.
+Le décompte correspond aux blocs d’équations LaTeX, sans déduplication des équations communes à plusieurs disciplines. Chaque entrée explicative peut regrouper plusieurs équations.
