@@ -75,7 +75,7 @@ $$
 **In the canonical ensemble:**
 
 $$
-Z=\operatorname{Tr}\left(e^{-\hat H/(k_BT)}\right)
+Z=\mathrm{Tr}\left(e^{-\hat H/(k_BT)}\right)
 $$
 
 $$
