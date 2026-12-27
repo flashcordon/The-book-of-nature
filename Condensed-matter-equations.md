@@ -29,13 +29,13 @@ $$
 
 $$
 \begin{aligned}
-\hat H={}&-\sum_i\frac{\hbar^2}{2m_e}\nabla_i^2
+\hat H &=-\sum_i\frac{\hbar^2}{2m_e}\nabla_i^2
 -\sum_I\frac{\hbar^2}{2M_I}\nabla_I^2\\
 &+\frac{e^2}{4\pi\varepsilon_0}
 \left[
-\sum_{i<j}\frac{1}{\lvert\mathbf r_i-\mathbf r_j\rvert}
-+\sum_{I<J}\frac{Z_IZ_J}{\lvert\mathbf R_I-\mathbf R_J\rvert}
--\sum_{i,I}\frac{Z_I}{\lvert\mathbf r_i-\mathbf R_I\rvert}
+\sum_{i\lt j}\frac{1}{|\mathbf r_i-\mathbf r_j|}
++\sum_{I\lt J}\frac{Z_IZ_J}{|\mathbf R_I-\mathbf R_J|}
+-\sum_{i,I}\frac{Z_I}{|\mathbf r_i-\mathbf R_I|}
 \right]
 \end{aligned}
 $$
