@@ -1,0 +1,1 @@
+- [Cosmografica Biblica](https://www.gianlucabosi.it/cosmografia-biblica/#) - Gianluca Bosi (2021)
