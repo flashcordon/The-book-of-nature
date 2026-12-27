@@ -980,14 +980,7 @@ $$
 **For fully polarized monochromatic light in a fixed transverse basis:**
 
 $$
-\mathbf J=
-\begin{pmatrix}
-E_{0x}\\E_{0y}
-\end{pmatrix}
-=
-\begin{pmatrix}
-A_xe^{i\phi_x}\\A_ye^{i\phi_y}
-\end{pmatrix}
+\mathbf{J}=\begin{pmatrix}E_{0x}\cr E_{0y}\end{pmatrix}=\begin{pmatrix}A_x e^{i\phi_x}\cr A_y e^{i\phi_y}\end{pmatrix}
 $$
 
 $$
