@@ -311,32 +311,27 @@ $$
 **In paraxial optics, using ray vector $(y,\theta)$ within a uniform medium:**
 
 $$
-\begin{pmatrix}y_2\\\theta_2\end{pmatrix}
-=
-\begin{pmatrix}A&B\\C&D\end{pmatrix}
-\begin{pmatrix}y_1\\\theta_1\end{pmatrix}
+\begin{pmatrix}y_2\cr\theta_2\end{pmatrix}=\begin{pmatrix}A&B\cr C&D\end{pmatrix}\begin{pmatrix}y_1\cr\theta_1\end{pmatrix}
 $$
 
 **Free propagation through distance $d$:**
 
 $$
-M_{\mathrm{prop}}=
-\begin{pmatrix}1&d\\0&1\end{pmatrix}
+M_{\mathrm{prop}}=\begin{pmatrix}1&d\cr 0&1\end{pmatrix}
 $$
 
 **Thin lens of focal length $f$:**
 
 $$
-M_{\mathrm{lens}}=
-\begin{pmatrix}1&0\\-1/f&1\end{pmatrix}
+M_{\mathrm{lens}}=\begin{pmatrix}1&0\cr -1/f&1\end{pmatrix}
 $$
 
 **Plane refraction from index $n_1$ to $n_2$:**
 
 $$
-M_{\mathrm{interface}}=
-\begin{pmatrix}1&0\\0&n_1/n_2\end{pmatrix}
+M_{\mathrm{interface}}=\begin{pmatrix}1&0\cr 0&n_1/n_2\end{pmatrix}
 $$
+
 
 **In plain language:** An optical system can be represented as a product of matrices acting on ray height and paraxial slope. Each propagation, lens or interface changes these quantities in a defined way. Matrices multiply in the order experienced by the light, with the first element acting on the right.
 
