@@ -79,10 +79,10 @@ $$
 ### 1.5. Monochromatic plane wave
 
 $$
-\mathbf E(\mathbf r,t)=
-\mathrm{Re}\left\{
-\mathbf E_0e^{i(\mathbf k\cdot\mathbf r-\omega t)}
-\right\}
+\mathbf{E}(\mathbf{r},t)=
+\mathrm{Re}\left(
+\mathbf{E}_0 e^{i(\mathbf{k}\cdot\mathbf{r}-\omega t)}
+\right)
 $$
 
 **In plain language:** An ideal plane wave has planar surfaces of constant phase. Its wave vector determines the propagation direction and wavelength, its frequency determines how rapidly the field oscillates, and its complex amplitude specifies amplitude and polarization.
