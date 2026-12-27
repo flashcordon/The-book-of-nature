@@ -760,7 +760,7 @@ $$
 ### 7.8. Angular size of the acoustic horizon
 
 $$
-\theta_*=\frac{r_s(z_*)}{D_M(z_*)}
+\theta_{\ast}=\frac{r_s(z_{\ast})}{D_M(z_{\ast})}
 $$
 
 $$
